@@ -18,7 +18,7 @@ My work focuses on **Generative AI engineering and full-stack development**. I b
 - 🤖 Building end-to-end RAG pipelines, conversational AI chatbots, and vector-search workflows
 - 💻 Full-stack engineering with React, Next.js, TypeScript, Node.js, MongoDB, and REST APIs (30% web load latency optimization)
 - 📜 Certified in **Microsoft Azure Fundamentals (AZ-900)**, **Anthropic Claude 101**, and **ITIL Foundation**
-- 📫 Reach me at **thevandanarai108@gmail.com** | [LinkedIn](https://www.linkedin.com/in/thevandanarai) | [LeetCode](https://leetcode.com/thevandanarai/)
+- 📫 Reach me at **thevandanarai108@gmail.com** | [LinkedIn](https://www.linkedin.com/in/thevandanarai)
 
 ### Current Focus
 
