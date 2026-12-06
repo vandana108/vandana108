@@ -12,9 +12,8 @@ My work focuses on **Generative AI engineering and full-stack development**. I b
 
 ### About Me
 
-- 📍 Based in **Varanasi / Lucknow, Uttar Pradesh, India**
-- 🎓 Bachelor's in Computer Science and Engineering — Dr. A.P.J. Abdul Kalam Technical University, India (CGPA: 8.7)
 - 💼 Analyst at **HCL Technologies** (Feb 2024 – Present) | Previously Internship Trainee at **Coding Ninjas** (Oct 2023 – Jan 2024)
+- 🎓 Bachelor's in Computer Science and Engineering — Dr. A.P.J. Abdul Kalam Technical University, India (CGPA: 8.7)
 - 🤖 Building end-to-end RAG pipelines, conversational AI chatbots, and vector-search workflows
 - 💻 Full-stack engineering with React, Next.js, TypeScript, Node.js, MongoDB, and REST APIs (30% web load latency optimization)
 - 📜 Certified in **Microsoft Azure Fundamentals (AZ-900)**, **Anthropic Claude 101**, and **ITIL Foundation**
