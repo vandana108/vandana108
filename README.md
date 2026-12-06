@@ -28,10 +28,6 @@ My work focuses on **Generative AI engineering and full-stack development**. I b
 - Engineering responsive, low-latency full-stack web apps with React, Next.js, TypeScript, and REST APIs
 - Deploying cloud-ready applications with Microsoft Azure and Vercel
 
-### Featured Projects
-
-- **[AI-Powered PDF QA Chatbot (RAG)](https://github.com/vandana108/ai-pdf-rag-chatbot)** — End-to-end RAG application for natural-language Q&A over PDFs using Python, Google Gemini API, ChromaDB, and Streamlit.
-- **[Make My Marriage](https://make-my-marriage-yg1v-msy4hhpwt-vandana108.vercel.app/)** — Full-stack web application built with Next.js, React, TypeScript, Node.js, MongoDB Atlas, Mongoose, Zod, and Vercel.
 
 ---
 
